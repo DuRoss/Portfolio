@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.personal.bookshelf" android:versionCode="26" android:versionName="2.6">
+<uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+<application android:icon="@mipmap/ic_launcher" android:label="Bookshelf" android:largeHeap="true" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+<activity android:name=".Main" android:exported="true" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+</activity></application></manifest>
