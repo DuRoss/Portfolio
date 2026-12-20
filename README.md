@@ -1,16 +1,57 @@
 # Portfolio
-I originally created this portfolio as part of the capstone for my bachelor's in computer science. I have since added a few recent programs, as well as screenshots for some of the more complicated ones. I hope to showcase some of the work I've put in to become a better software developer.
+
+I originally created this portfolio as part of the capstone for my bachelor's in computer science. I have since added a few recent programs, as well as screenshots for some of the more complicated ones. I hope to showcase some of the work that I've put in to become a better software developer.
+
 ## Bookshelf
-This is an Android app created in collaboration with a friend of mine. It's designed to keep track of a library of of comics, manga, books, and pdfs. They can be accessed and read by the app. Bookshelf can also keep track of series of books, and saves the user's place in a book/series. Its continue reading feature can then pick up on the exact page. It gives the user several options for viewing, page turning, size, and magnification. There are several themes the user can choose from, presentation adjustments, and an adjustable thumbnail cache.
 
-As stated before, I worked on this with a friend who came up with the idea. She had issues with finding a good comic book reading app for her tablet and decided to make her own. She used Claude AI tools to much of the development. I started helping her with QA testing and some troubleshooting and coding assistance. I originally wasn't going to include it, but she felt I was an important contribution to finishing the app in about a week and a half.
+*Built with: Android*
+
+This is an Android app created in collaboration with a friend of mine. It's designed to keep track of a library of comics, manga, books, and PDFs, which can be opened and read in the app. Bookshelf can also keep track of series of books and saves the user's place in a book or series, so its continue-reading feature can resume on the exact page.
+
+**Features**
+
+- Several options for viewing mode, page turning, size, and magnification
+- Multiple themes to choose from
+- Presentation adjustments
+- An adjustable thumbnail cache
+
+As mentioned above, I worked on this with a friend who came up with the idea. She had trouble finding a good comic book reading app for her tablet, so she decided to make her own. She used Claude AI tools for much of the development. I started by helping with QA testing, troubleshooting, and some coding assistance. I originally wasn't going to include it, but she felt my contribution was important to finishing the app in about a week and a half.
+
 ## Farkle
-This folder holds the files relevant to my Farkle programs. You will find the original C++ version, the Python enhancement, and the rules text file for the project. The original reason for this program was a final project in a C++ course. Then the Python version came about due to my capstone for my degree requiring me to port a program I previously made into another language. Since I had a lot of fun making the C++ version, and I had been practicing Python again recently, I decided to port the game to Python. These are both text based versions of the dice game Farkle. The rules text file can be read in by the program and display the rules and instructions for the game. The porting from C++ to Python was a process that I was able to finish in a single night due to Python's features and simpler syntax.
-## Pokemon Stadium 2 Move Reference
-This was an idea I came up with when thinking about modding the N64 game Pokemon Stadium 2. I had played the game with a friend and we were frustrated by the default move choices for our favorite Pokemon. I thought about learning how to make the changes. I realized that navigating web pages would be frustrating and take time and collecting data on moves from that era of the Pokemon franchise would take effort. So I made a Python program that interacts with PokeAPI. This pulls information from the API for moves of the Pokemon in the original game and collects their move data. The program has a wait timer to avoid spamming the API. There is also a cache that exists while the program is running. This program stores the data for each move that is looked up. This speeds up the time collection time when different Pokemon have a move that was already looked up. This makes each subsequent Pokemon look up faster for all 251 Pokemon. Once the lookup is complete, the program exports a JSON file.
 
-This program is then accompanied by a second Python program that creates a local web app with the Streamlit module for Python. This opens and makes each Pokemon searchable and displays their movelist in an easy to read way. This was a quick experiment using Claude AI coding tools. I wanted to experiment with making a program fully with AI coding tools, and I needed a good way to view the JSON that the move reference program exports.
-## Pokemon Battler
-This folder contains the Pokemon Battler original version and the upgraded version. This program originally started as a way to practice the Python skills I had learned. I started recreating the Pokemon battle system. The program uses the stats, moves, and interactions form the video game series and recreates them. I then created an upgraded version for the capstone for my Computer Science course. It currently is all text based and has several Pokemon implemented. The battles contain many of the elements of normal Pokemon battles. It uses the correct math and includes interactions for critical hits, status conditions, and super effective damage. This is a program that could use many more features, but it is a pretty complex little recreation for what it is.
+*Built with: C++, Python*
+
+This folder holds the files for my *Farkle* programs: the original C++ version, the Python port, and a rules text file. The original version was a final project for a C++ course. The Python version came about because my capstone required me to port a program I had previously made into another language. Since I had a lot of fun making the C++ version and had been practicing Python again recently, I decided to port the game to Python.
+
+Both are text-based versions of the dice game *Farkle*. The rules file can be read by the program, which displays the rules and instructions for the game. Thanks to Python's features and simpler syntax, I was able to finish the port in a single night.
+
+## Pokémon Stadium 2 Move Reference
+
+*Built with: Python, `PokeAPI`, `Streamlit`, `JSON`*
+
+This was an idea I came up with when thinking about modding the N64 game *Pokémon Stadium 2*. I had played the game with a friend, and we were frustrated by the default move choices for our favorite Pokémon. I thought about learning how to make the changes, but I realized that navigating web pages would be frustrating and time-consuming, and collecting move data from that era of the Pokémon franchise would take effort. So I made a Python program that interacts with `PokeAPI`.
+
+### Move Reference Tool
+
+The program pulls move data from the API for each Pokémon in the original game. Once the lookup is complete, it exports a `JSON` file.
+
+- **Wait timer:** Avoids spamming the API.
+- **In-memory cache:** Stores the data for each move that is looked up while the program is running. This speeds up collection time when different Pokémon share a move that was already looked up, making each subsequent lookup faster across all 251 Pokémon.
+
+### Streamlit Viewer
+
+A second Python program accompanies the tool and creates a local web app with the `Streamlit` module. The app lets you search for any Pokémon and displays its move list in an easy-to-read way. This was a quick experiment using Claude AI coding tools: I wanted to try building a program entirely with AI coding tools, and I needed a good way to view the `JSON` that the move reference program exports.
+
+## Pokémon Battler
+
+*Built with: Python*
+
+This folder contains the original and upgraded versions of Pokémon Battler. The program began as a way to practice the Python skills I had learned, and I started by recreating the Pokémon battle system. It uses the stats, moves, and interactions from the video game series. I then created an upgraded version for the capstone for my computer science course.
+
+The program is entirely text-based and currently has several Pokémon implemented. The battles contain many of the elements of normal Pokémon battles, using accurate formulas and including critical hits, status conditions, and type effectiveness. It could use many more features, but it is a pretty complex little recreation for what it is.
+
 ## Pong
-This is another Python practice program. It was a quick recreation of the Atari game Pong, made in Python. It allows for two players to control separate paddles and play a game of Pong. The game keeps track of score and the ball gets faster each time it is struck. It was a simple recreation to test coding a more active style game than the Pokemon Battler.
+
+*Built with: Python*
+
+This is another Python practice program. It's a quick recreation of the Atari game *Pong*. It allows two players to control separate paddles and play a game of *Pong*. The game keeps track of the score, and the ball gets faster each time it is struck. It was a simple recreation to test coding a more action-oriented game than Pokémon Battler.
