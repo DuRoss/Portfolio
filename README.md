@@ -17,6 +17,8 @@ This is an Android app created in collaboration with a friend of mine. It's desi
 
 As mentioned above, I worked on this with a friend who came up with the idea. She had trouble finding a good comic book reading app for her tablet, so she decided to make her own. She used Claude AI tools for much of the development. I started by helping with QA testing, troubleshooting, and some coding assistance. I originally wasn't going to include it, but she felt my contribution was important to finishing the app in about a week and a half.
 
+<img src="Bookshelf App/Screenshots/Screenshot_20261219-211630_Bookshelf.png" alt="Screenshot of Bookshelf main dashboard" width="180"> <img src="Bookshelf App/Screenshots/Screenshot_20261219-212139_Bookshelf.png" alt="Screenshot of Bookshelf reader displaying 'The Way of the Househusband" width="180"> <img src="Bookshelf App/Screenshots/Screenshot_20261219-212210_Bookshelf.png" alt="Screenshot of Bookshelf displaying contents for Star Trek: The Next Generation book" width="180"> <img src="Bookshelf App/Screenshots/Screenshot_20261219-212546_Bookshelf.png" alt="Screenshot of Bookshelf settings on main dashboard" width="180"> <img src="Bookshelf App/Screenshots/Screenshot_20261219-212527_Bookshelf.png" alt="Screenshot of Bookshelf theme options" width="180">
+
 ## Farkle
 
 *Built with: C++, Python*
@@ -41,6 +43,8 @@ The program pulls move data from the API for each Pokémon in the original game.
 ### Streamlit Viewer
 
 A second Python program accompanies the tool and creates a local web app with the `Streamlit` module. The app lets you search for any Pokémon and displays its move list in an easy-to-read way. This was a quick experiment using Claude AI coding tools: I wanted to try building a program entirely with AI coding tools, and I needed a good way to view the `JSON` that the move reference program exports.
+
+<img src="Pokemon%20Stadium%202%20Move%20Reference/WebAppExample.png" alt="Streamlit web app showing a Pokémon's move list" width="600">
 
 ## Pokémon Battler
 
