@@ -1,6 +1,6 @@
 # Portfolio
 
-I originally created this portfolio as part of the capstone for my bachelor's in computer science. I have since added a few recent programs, as well as screenshots for some of the more complicated ones. I hope to showcase some of the work that I've put in to become a better software developer.
+I originally created this portfolio as part of the capstone for my bachelor's in computer science. I have since added a few recent programs. I hope to showcase some of the work that I've put in to become a better software developer.
 
 ## Bookshelf
 
