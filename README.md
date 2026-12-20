@@ -42,6 +42,8 @@ The program pulls move data from the API for each Pokémon in the original game.
 
 A second Python program accompanies the tool and creates a local web app with the `Streamlit` module. The app lets you search for any Pokémon and displays its move list in an easy-to-read way. This was a quick experiment using Claude AI coding tools: I wanted to try building a program entirely with AI coding tools, and I needed a good way to view the `JSON` that the move reference program exports.
 
+![Screenshot of Web App](Portfolio/Pokemon%20Stadium%202%20Move%20Reference/WebAppExample.png)
+
 ## Pokémon Battler
 
 *Built with: Python*
